@@ -13,8 +13,8 @@ Gemaakt: donderdag 3 december 2026. Volgende vernieuwing: donderdag 7 januari 20
 |---|---|---|---|---|---|---|
 | 49 | WKR 2027 en vitaliteit | wkr 2027 vitaliteit | HR-manager, teamleider | budget 2027 vastleggen in december | zakelijk | concept (id 55) |
 | 49 | Spierpijn na training | spierpijn na training | Victor, starters | starters in januari | particulier | concept (id 56) |
-| 50 | Physiotherapy cover 2027: what to check before 1 January (NL + EN, internationals-onderwerp) | aanvullende verzekering fysiotherapie 2027 / physiotherapy insurance netherlands | international professional, verwijscliënt | overstappen kan tot 31 december | particulier | gepland; eerst bij Ian checken welke fysio via partner loopt |
-| 50 | Vitaliteitsbeleid opzetten in het mkb | vitaliteitsbeleid mkb | CEO of HR in het mkb | plannen voor 2027 | zakelijk | gepland |
+| 50 | Physiotherapy cover 2027: what to check before 1 January (NL + EN, internationals-onderwerp) | aanvullende verzekering fysiotherapie 2027 / physiotherapy insurance netherlands | international professional, verwijscliënt | overstappen kan tot 31 december | particulier | concept (id 58); fysio via partner nog bevestigen |
+| 50 | Vitaliteitsbeleid opzetten in het mkb | vitaliteitsbeleid mkb | CEO of HR in het mkb | plannen voor 2027 | zakelijk | concept (id 59), hoofdwoord vitaliteit mkb |
 | 51 | Goede voornemens volhouden met een vaste afspraak | goede voornemens sporten volhouden | Alex, Alain | aanloop naar januari | particulier | gepland; nieuwe invalshoek nodig naast blog 36 en 47 |
 | 51 | Krachttraining voor hardlopers richting de NN CPC Loop | krachttraining hardlopers | Victor, Sofia | CPC Loop Den Haag in maart, start opbouw januari | particulier | gepland; datum CPC 2027 nog bevestigen |
 | 52 | Lang zitten op het werk: wat het doet en wat je eraan doet | lang zitten werk gezondheid | teamleider, HR | eerste werkweken januari | zakelijk | gepland |
