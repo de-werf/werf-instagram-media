@@ -14,17 +14,21 @@
    - Blog: https://www.werf.fit/blog/wkr-2027-vitaliteit
    - PDF: https://raw.githubusercontent.com/de-werf/werf-instagram-media/main/2026-12-21/linkedin/wkr_2027_vitaliteit_v2.pdf
    - Uitnodiging: training op locatie met je team (leefstijlsessie).
-   - Score: 8/10. Twijfels van vorige week staan nog open: controleer in Buffer of de PDF als carrousel laadt (vorige week toonde Buffer 0 pagina's), en of "wat ik zelf zou doen: begin met een meting" klopt.
+   - Score: 8/10. Hersteld op 28 december: het nagetekende logo is vervangen door het officiele beeldmerk (keiwit) en de kleuren zijn gelijkgetrokken met de brandguide. De PDF hangt nu als echt document in Buffer (6 pagina's na upload). Nog open: controleer in de preview of de carrousel laadt, en of "wat ik zelf zou doen: begin met een meting" klopt.
 2. **Zondag 3 januari 19.00 (nieuw, concept): Na de winterstop eerst kijken**
    - Format: tekst met beeld (grafiek in huisstijl). Geen blog; eigen verhaal uit de topsport.
    - Doelgroep: drukke professionals en ondernemers. Doel: reacties en aanvragen voor een vitaliteitscheck in januari.
    - Beeld: https://raw.githubusercontent.com/de-werf/werf-instagram-media/main/2026-12-28/linkedin/na_de_winterstop_v2.jpg
    - Uitnodiging: vitaliteitscheck in de studio aan de Pansierstraat (bericht sturen). Geen prijs genoemd.
-   - Score: 8/10.
+   - Score: 8/10. Hersteld op 28 december: officieel beeldmerk (keiwit) en merkkleuren Basalt, Keiwit, Cement en Impuls oranje.
    - Twijfels: (a) "Na de feestdagen begonnen we niet met de hardste sessie, maar met kijken waar iedereen stond" is mijn weergave van hoe het in de topsport gaat; klopt dat zo met jouw tijd bij het damesteam? (b) De Nieuwjaarsduik wordt soms afgelast bij harde wind; de zin is algemeen geformuleerd, maar check hem op zondag. (c) Zondagavond is een gok; alternatief is maandag 4 januari 7.30. (d) De post zegt niets over hoe vaak je traint; dat laat ik over aan de post over blog 63 volgende week, zodat ze niet dubbelen.
 
 ## Voor volgende week (voorstel)
 1. Blog 63 "Hoe vaak per week sporten als je begint?" (https://www.werf.fit/blog/hoe-vaak-per-week-sporten) en blog 64 "Goede voornemens op het werk" (https://www.werf.fit/blog/goede-voornemens-op-het-werk) zijn gepubliceerd en nog niet op LinkedIn geweest. Ik bewaar ze voor de week van 4 januari, als iedereen weer aan het werk is: 63 als carrousel met de voorbeeldweek, 64 als post voor teams. Dan houd ik de WKR-post deze week als enige blogpost.
+
+## Merkcheck
+1. De LinkedIn-beelden sinds december hadden een nagetekend logo (drie rechte strepen) in plaats van het officiele beeldmerk. Voor de twee concepten van deze week is dat hersteld. De al geplaatste posts "Plan je rust eerst" (21 december) en "AI: waar gaat de tijd heen" (17 december) hebben het nog; die zijn live en laat ik staan, tenzij je ze wilt vervangen.
+2. Vanaf nu gebruik ik voor LinkedIn de officiele logobestanden (beeldmerk keiwit op donker, basalt op licht), niet herkleurd of nagetekend.
 
 ## Wat je zelf doet
 - De twee concepten nakijken en inplannen in Buffer (de WKR-post opnieuw van datum voorzien).
