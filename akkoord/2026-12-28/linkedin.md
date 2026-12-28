@@ -12,13 +12,13 @@
    - Dit concept stond op 23 december 16.00 en is niet geplaatst; het staat nog als concept in Buffer met een datum in het verleden. Voorstel: inplannen op woensdag 30 december 16.00, nog net voor de ingang op 1 januari. Alternatief: maandag 4 januari.
    - Format: documentcarrousel, 6 dia's. Doelgroep: werkgevers, HR en ondernemers met een team. Doel: reacties en een leefstijlsessie in januari.
    - Blog: https://www.werf.fit/blog/wkr-2027-vitaliteit
-   - PDF: https://raw.githubusercontent.com/de-werf/werf-instagram-media/main/2026-12-21/linkedin/wkr_2027_vitaliteit.pdf
+   - PDF: https://raw.githubusercontent.com/de-werf/werf-instagram-media/main/2026-12-21/linkedin/wkr_2027_vitaliteit_v2.pdf
    - Uitnodiging: training op locatie met je team (leefstijlsessie).
    - Score: 8/10. Twijfels van vorige week staan nog open: controleer in Buffer of de PDF als carrousel laadt (vorige week toonde Buffer 0 pagina's), en of "wat ik zelf zou doen: begin met een meting" klopt.
 2. **Zondag 3 januari 19.00 (nieuw, concept): Na de winterstop eerst kijken**
    - Format: tekst met beeld (grafiek in huisstijl). Geen blog; eigen verhaal uit de topsport.
    - Doelgroep: drukke professionals en ondernemers. Doel: reacties en aanvragen voor een vitaliteitscheck in januari.
-   - Beeld: https://raw.githubusercontent.com/de-werf/werf-instagram-media/main/2026-12-28/linkedin/na_de_winterstop.jpg
+   - Beeld: https://raw.githubusercontent.com/de-werf/werf-instagram-media/main/2026-12-28/linkedin/na_de_winterstop_v2.jpg
    - Uitnodiging: vitaliteitscheck in de studio aan de Pansierstraat (bericht sturen). Geen prijs genoemd.
    - Score: 8/10.
    - Twijfels: (a) "Na de feestdagen begonnen we niet met de hardste sessie, maar met kijken waar iedereen stond" is mijn weergave van hoe het in de topsport gaat; klopt dat zo met jouw tijd bij het damesteam? (b) De Nieuwjaarsduik wordt soms afgelast bij harde wind; de zin is algemeen geformuleerd, maar check hem op zondag. (c) Zondagavond is een gok; alternatief is maandag 4 januari 7.30. (d) De post zegt niets over hoe vaak je traint; dat laat ik over aan de post over blog 63 volgende week, zodat ze niet dubbelen.
