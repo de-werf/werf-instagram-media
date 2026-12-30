@@ -5,6 +5,7 @@
 - 2026-12-15: Gebruik de maandelijkse export uit Search Console (top 10 blogs op klikken en vertoningen), die Ian in geheugen/ laat zetten, bij de onderwerpkeuze op de eerste donderdag van de maand. Ontbreekt de export, meld dat in de notitie.
 - 2026-12-24: Zet een Haags event in het maandplan als er die maand een passend event is, en schrijf het blog tien tot twaalf weken voor het event, zodat het past bij een startperiode van drie cycli. Is er geen passend event, forceer dan geen onderwerp.
 - 2026-12-24: Zegt Ian "akkoord" op blogs in deze sessie, vraag dan één keer ter bevestiging. Na zijn tweede akkoord verstuurt Bron zelf de mail aan Steven over de concepten, publiceert de blogs (NL en EN), doet de live-controle en mailt Steven de live-links. Zonder dat akkoord blijft alles concept en verstuurt Ian de mail zelf.
+- 2026-12-30: Houd in het maandplan een vaste lijst bij van het hoofdwoord van elk gepubliceerd en elk concept-blog, en toets elk nieuw onderwerp daaraan voordat je het kiest, zodat blogs niet op hetzelfde zoekwoord concurreren.
 
 ## Afgewezen
 - 2026-12-15: Een vierde bron per blog toestaan; het maximum blijft drie.
