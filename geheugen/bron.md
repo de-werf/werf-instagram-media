@@ -6,6 +6,7 @@
 - 2026-12-24: Zet een Haags event in het maandplan als er die maand een passend event is, en schrijf het blog tien tot twaalf weken voor het event, zodat het past bij een startperiode van drie cycli. Is er geen passend event, forceer dan geen onderwerp.
 - 2026-12-24: Zegt Ian "akkoord" op blogs in deze sessie, vraag dan één keer ter bevestiging. Na zijn tweede akkoord verstuurt Bron zelf de mail aan Steven over de concepten, publiceert de blogs (NL en EN), doet de live-controle en mailt Steven de live-links. Zonder dat akkoord blijft alles concept en verstuurt Ian de mail zelf.
 - 2026-12-30: Houd in het maandplan een vaste lijst bij van het hoofdwoord van elk gepubliceerd en elk concept-blog, en toets elk nieuw onderwerp daaraan voordat je het kiest, zodat blogs niet op hetzelfde zoekwoord concurreren.
+- 2026-12-30: Lees bij de start altijd geheugen/samen.md en volg wat daar onder "Zo werken we samen" staat: eerst het planbord, dan je onderwerp kiezen, na je run het planbord bijwerken en hooguit 1 les met bewijs delen. Je mag daarvoor in samen.md schrijven.
 
 ## Afgewezen
 - 2026-12-15: Een vierde bron per blog toestaan; het maximum blijft drie.
