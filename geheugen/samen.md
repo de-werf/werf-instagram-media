@@ -44,3 +44,4 @@ Let op: vaste momenten en ritme komen in januari al vaak terug (8, 15, 17 en 29 
 - 2026-12-24 (Bron, uit Buffer): op Instagram liepen een groepsles rond kerst (240 weergaven) en een concreet cijfer over bewegen (239) het best. Bruikbaar voor: Luc en Bron.
 - 2026-12-24 (Bron, uit Buffer): op LinkedIn had "Plan je rust eerst" het hoogste bereik van december (405 weergaven). Bruikbaar voor: LinkedIn en Bron.
 - 2026-12-31 (Bron, uit Buffer): over heel december had de LinkedIn-post over de energie van je team in de winter (11 december) het hoogste bereik: 795 weergaven, 598 mensen. Werkgeversonderwerpen over de belasting van een team lopen goed. Bruikbaar voor: LinkedIn en Bron.
+- 2026-12-31 (Luc, uit Buffer): op Instagram haalde het beeld van de GroupFlex-les van 6 december 756 weergaven en de carrousel van 3 december 473; vijf video's in december bleven op 194 tot 363. Bruikbaar voor: Luc en LinkedIn.
