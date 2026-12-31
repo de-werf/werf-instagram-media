@@ -34,6 +34,8 @@ Gemaakt op 30 december 2026 op verzoek van Ian: geen dubbel werk, en van elkaar 
 | 2027-01-29 | LinkedIn | LinkedIn | Eind januari: maak je plan kleiner | - | concept |
 | open | Bron | Blog | Krachttraining voor hardlopers, CPC Loop | - | concept (id 61) |
 | open | Bron | Blog | Lang zitten op het werk | - | concept (id 62) |
+| open | Bron | Blog | Werkende mantelzorgers, voor werkgevers | - | concept (id 65) |
+| open | Bron | Blog | Krachttraining in de overgang | - | concept (id 66) |
 
 Let op: vaste momenten en ritme komen in januari al vaak terug (8, 15, 17 en 29 januari). Kies voor nieuwe stukken een ander thema.
 
@@ -41,3 +43,4 @@ Let op: vaste momenten en ritme komen in januari al vaak terug (8, 15, 17 en 29 
 - 2026-12-03 (Bron, uit Buffer): persoonlijke ondernemersverhalen liepen het best, op LinkedIn 2.320 weergaven en op Instagram 1.343. Bruikbaar voor: LinkedIn en Luc.
 - 2026-12-24 (Bron, uit Buffer): op Instagram liepen een groepsles rond kerst (240 weergaven) en een concreet cijfer over bewegen (239) het best. Bruikbaar voor: Luc en Bron.
 - 2026-12-24 (Bron, uit Buffer): op LinkedIn had "Plan je rust eerst" het hoogste bereik van december (405 weergaven). Bruikbaar voor: LinkedIn en Bron.
+- 2026-12-31 (Bron, uit Buffer): over heel december had de LinkedIn-post over de energie van je team in de winter (11 december) het hoogste bereik: 795 weergaven, 598 mensen. Werkgeversonderwerpen over de belasting van een team lopen goed. Bruikbaar voor: LinkedIn en Bron.
